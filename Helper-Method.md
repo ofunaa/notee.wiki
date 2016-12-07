@@ -26,8 +26,7 @@
 
 `notee(search_txt)` method return the published post.
 
-#### search_txt:
-
+**search_txt:**
 - post_id
 - post_slug
 
@@ -56,8 +55,7 @@
 
 `notee_categories` returns hash that all published categories and the number of articles in the category
 
-#### return hash format
-
+**return hash format**
 ```
 {notee.category.name, notee.count}
 ```
@@ -66,8 +64,7 @@
 
 `notee_archives` returns hash that month and the number of articles in the month
 
-#### return hash format
-
+**return hash format**
 ```
 {notee.time, notee.count}
 ```
