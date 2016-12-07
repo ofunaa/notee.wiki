@@ -1,14 +1,14 @@
-# View Helper Method
+## View Helper Method
 
-## notee_content(post)
+### notee_content(post)
 
 `notee_content(post)` converts post in markdown notation nice to html and returns it.
 
-## notee_comment_box(post_id)
+### notee_comment_box(post_id)
 
 `notee_comment_box(post_id)` render "notee/partials/comment_box.html.erb"
 
-## notee_meta(meta = Notee.blog_meta)
+### notee_meta(meta = Notee.blog_meta)
 
 `notee_meta(meta = Notee.blog_meta)` sets and returns meta information feeling nice.
 
