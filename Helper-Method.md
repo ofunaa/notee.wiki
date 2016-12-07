@@ -31,7 +31,7 @@
 - post_id
 - post_slug
 
-### notees`
+### notees
 
 `notee(search_txt)` method return all published post.
 
