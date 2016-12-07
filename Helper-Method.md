@@ -2,37 +2,37 @@
 
 ### notee_content(post)
 
-`notee_content(post)` converts post in markdown notation nice to html and returns it.
+`notee_content(post)` converts post in markdown notation nice to html and returns it.  
 
 ### notee_comment_box(post_id)
 
-`notee_comment_box(post_id)` render "notee/partials/comment_box.html.erb"
+`notee_comment_box(post_id)` render "notee/partials/comment_box.html.erb"  
 
 ### notee_meta(meta = Notee.blog_meta)
 
-`notee_meta(meta = Notee.blog_meta)` sets and returns meta information feeling nice.
+`notee_meta(meta = Notee.blog_meta)` sets and returns meta information feeling nice.  
 
 ### notee_title
 
-`notee_title` return CMS(blog) title
+`notee_title` return CMS(blog) title  
 
 ### notee_description
 
-`notee_description` return CMS(blog) description
+`notee_description` return CMS(blog) description  
 
 ## Helper Method
 
-### notee(search_txt)
+### notee(search_txt)  
 
 `notee(search_txt)` method return the published post.
 
 **search_txt:**
 - post_id
-- post_slug
+- post_slug  
 
 ### notees
 
-`notee(search_txt)` method return all published post.
+`notee(search_txt)` method return all published post.  
 
 ### category_notees(search_txt)
 
@@ -41,15 +41,15 @@
 #### search_txt:
 
 - category_slug
-- category_name
+- category_name  
 
 ### archive_notees(year, month)
 
-`archive_notees(year, month)` method return posts correspond to year or year and month.
+`archive_notees(year, month)` method return posts correspond to year or year and month.  
 
 ### writer_notees(name_or_id)
 
-`writer_notees(name_or_id)` method return writer.posts correspond to name or id.
+`writer_notees(name_or_id)` method return writer.posts correspond to name or id.  
 
 ### notee_categories
 
@@ -59,6 +59,7 @@
 ```
 {notee.category.name, notee.count}
 ```
+  
 
 ### notee_archives
 
@@ -71,11 +72,11 @@
 
 ### notee_writers
 
-`notee_writers` returns all writers
+`notee_writers` returns all writers  
 
 ### notee_comments(post_id)
 
-`notee_comments(post_id)` return comments on that article of post_id
+`notee_comments(post_id)` return comments on that article of post_id  
 
 ### notee_set_meta_by_post(post)
 
